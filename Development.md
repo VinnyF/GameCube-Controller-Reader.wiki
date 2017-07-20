@@ -32,7 +32,7 @@ I started this project with an [Arduino Starter Kit](https://store.arduino.cc/us
 a GameCube controller extension cable, multimeter, wire cutters, and some jumper wires. 
 I cut the extension cable, separated and stripped the wires, and hooked it up according to this schematic:
 
-![v1](images/v1.png "First schematic with transistor")
+![v1](https://github.com/VinnyF/GameCube-Controller-Reader/blob/master/images/v1.png "First schematic with transistor")
 
 The data line is active high, and is only pulled low to send data. My idea was to use a transistor as a 
 digital switch to pull the line low when needed. **This would also avoid the need to step down the voltage
@@ -83,7 +83,7 @@ void loop() {
 This was meant to constantly send a 1 (1&#956;s low followed by 3&#956;s high). The scope
 showed this:
 
-![s1](images/s1.PNG "Improper timing")
+![s1](https://github.com/VinnyF/GameCube-Controller-Reader/blob/master/images/s1.PNG "Improper timing")
 
 Clearly, something wrong was going on here. Aside from the period being longer than 4&#956;s, The signal
 was low longer than it was high, which was absolutely not intended. Adjusting the timing in the program
@@ -115,7 +115,7 @@ relay would be, too.
 
 Next, I thought I had a breakthrough. I would use a voltage divider, wired as shown:
 
-![v2](images/v2.png "Using a voltage divider")
+![v2](https://github.com/VinnyF/GameCube-Controller-Reader/blob/master/images/v2.png "Using a voltage divider")
 
 Theoretically, this would properly step down the voltage to 3.3V, and would hopefully work
 in both directions. I had to change the pull-up resistor to 10k&#8486; to compensate for the
@@ -150,7 +150,7 @@ takes too long to change state in order to be usable.
 I ordered a logic level converter and a soldering kit and then got to work. After I wired up the circuit to
 my new device, I became very confused and worried. Using the same code as above, the oscilloscope showed this:
 
-![s4](images/s4.PNG "A broken logic converter")
+![s4](https://github.com/VinnyF/GameCube-Controller-Reader/blob/master/images/s4.PNG "A broken logic converter")
 
 Two things seemed off here: First, The peaks looked almost more like a sawtooth wave than the desired square
 wave. More importantly, the voltage was not peaking at 3.3V. I'm sure a slightly lower peak would be
@@ -176,7 +176,7 @@ Although the Boolean array would work, using bytes looks and feels far more prof
 
 After determining the right timings, I ran the entire sequence, getting the following on the scope:
 
-![s5](images/s5.PNG "A successful ping with the controller response")
+![s5](https://github.com/VinnyF/GameCube-Controller-Reader/blob/master/images/s5.PNG "A successful ping with the controller response")
 
 Almost... something wrong is happening, but the ping seems to be successful. The first, "taller"
 part is the data that I sent. Everything after that is the response from the controller. The controller
@@ -190,7 +190,7 @@ immediately after the sequence. An easy way to do this would be to change the pi
 This also means, then, that PIN 3 could also be used to read the data coming back, and PIN 2 is no longer
 needed. This leaves me with the following final schematic:
 
-![v3](images/v3.png "The final schematic")
+![v3](https://github.com/VinnyF/GameCube-Controller-Reader/blob/master/images/v3.png "The final schematic")
 
 After pinging the controller, I immediately changed the mode of the pin to input. The result is like
 the above signal, but the controller pulling the line all the way down. Finally! After all this time,
@@ -246,13 +246,13 @@ in one function, with no gap between bytes. So, I put the entire 24-bit sequence
 int. I also added a stop bit at the end since I had the space. Using this method created a far better
 and more consistent sequence:
 
-![s6](images/s6.PNG "A proper ping sequence")
+![s6](https://github.com/VinnyF/GameCube-Controller-Reader/blob/master/images/s6.PNG "A proper ping sequence")
 
 Better yet, the response from the controller actually looked correct. Now I could go back to focusing on
 reading the data. I decided to attempt my original idea again, but this time I used the other probe
 on the oscilloscope to flag when the signal is being read.
 
-![s7](images/s7.PNG "The rising edge of the yellow signal marks when the data is read")
+![s7](https://github.com/VinnyF/GameCube-Controller-Reader/blob/master/images/s7.PNG "The rising edge of the yellow signal marks when the data is read")
 
 The rising edge of the yellow signal marks when the data is being read. Now, timing is even more
 crucial than it had been before. Once again, for the sake of consistency, I decided to read all
