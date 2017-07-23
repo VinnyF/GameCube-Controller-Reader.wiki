@@ -23,6 +23,6 @@ The controller does not have to be wired to Pin 3. See [Usage](https://github.co
 # Software
 3. Download the zip file of this project and extract the master folder. In the Arduino IDE, navigate to `Sketch > Include Library > Add .ZIP Library...`, then find the extracted folder and open it. The library should now be installed.
 
-4. Test the library with the GCReader test software or open `File > Examples > GC > gc_test` Running this code should output the state of the controller to the serial monitor.
+4. Test the library with the [GCReader test software](https://github.com/VinnyF/GameCube-Controller-Reader/wiki/Test-Software) or open `File > Examples > GC > gc_test` Running this code should output the state of the controller to the serial monitor.
 
 The other example, `servo_test` will calibrate a servo connected to Pin 9, then move linearly with the left joystick. Open the serial monitor while running for instructions.
