@@ -1,5 +1,5 @@
 # Hardware
-First, a warning. *Incorrectly setting up this project may permanently damage your controller. Proceed at your own risk.*
+First, a warning. **Incorrectly setting up this project may permanently damage your controller. Proceed at your own risk.**
 
 You will need:
 * An Arduino (See Board Compatibility)
