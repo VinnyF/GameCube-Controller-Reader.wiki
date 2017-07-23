@@ -18,7 +18,7 @@ You will need:
 
 Also, the 5V wire does not actually need to be connected. This wire powers the rumble motor, which currently doesn't seem to work anyway.
 
-The controller does not have to be wired to Pin 3. See Usage for more details.
+The controller does not have to be wired to Pin 3. See [Usage](https://github.com/VinnyF/GameCube-Controller-Reader/wiki/Usage) for more details.
 
 # Software
 3. Download the zip file of this project and extract the master folder. In the Arduino IDE, navigate to `Sketch > Include Library > Add .ZIP Library...`, then find the extracted folder and open it. The library should now be installed.
