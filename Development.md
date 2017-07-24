@@ -1,4 +1,3 @@
-# Development
 This page will explain in its entirety how this was developed. It exists for my own records as
 well as a way to help anyone who may be just starting out and wants to understand the design process. 
 <br>
