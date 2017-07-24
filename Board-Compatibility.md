@@ -4,7 +4,7 @@ This library was initially built for a 16MHz Arduino Uno Rev3. When initializing
 For the pin number, you can use any pin from pin 0-7. The library could be modified to support other pins, but right now that is not supported.
 
 ### Arduino Mega
-I had to modify some of the timings to make the library work on my Mega. You can specify `MEGA` in the second argument of the constructor if you are using this. **However, my Mega board is an off-brand board**, and so it is possible that this is the only reason the timings were slightly off. Feel free to try both keywords and see what works. Also, the [GCReader test software](https://github.com/VinnyF/GameCube-Controller-Reader/wiki/Test-Software) does not work on my board, but I also blame this on the board being off-brand and a malfunctioning serial port.
+I had to modify some of the timings to make the library work on my Mega. You can specify `MEGA` in the second argument of the constructor if you are using this. **However, my Mega board is an off-brand board**, and so it is possible that this is the only reason the timings were slightly off. Feel free to try both keywords and see what works. Also, the [GCReader test software](https://github.com/VinnyF/GameCube-Controller-Reader/wiki/Test-Software) does not work on my board, but I also blame this on the board being off-brand with a malfunctioning serial port.
 
 This will work with pins 18-21 on a Mega board.
 
