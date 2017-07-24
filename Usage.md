@@ -5,7 +5,7 @@ At the beginning of the program, initialize the controller object by calling
 ```Arduino
 GC_Controller NAME(PIN_NUMBER,BOARD_TYPE);
 ``` 
-(See Board Compatibility). The pin does not have to be setup in any way, as the library will handle that. `NAME` can be any variable name, which will be `gc` for the rest of this page.
+(See [Board Compatibility](https://github.com/VinnyF/GameCube-Controller-Reader/wiki/Board-Compatibility)). The pin does not have to be setup in any way, as the library will handle that. `NAME` can be any variable name, which will be `gc` for the rest of this page.
 
 ### Utility member functions
 The GC_Controller object has three public member functions that will change the state of the controller.
