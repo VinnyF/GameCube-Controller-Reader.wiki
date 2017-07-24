@@ -1,4 +1,4 @@
-[gcr](https://github.com/VinnyF/GameCube-Controller-Reader/blob/master/extras/images/gcr.PNG "GCReader v1.0")
+![gcr](https://github.com/VinnyF/GameCube-Controller-Reader/blob/master/extras/images/gcr.PNG "GCReader v1.0")
 
 The GCReader test software is packaged with the GC library. The source code is located in `/extras/GCReader` and the executable is located at `/extras/GCReader vX.X/GCReader.exe`. 
 
