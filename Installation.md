@@ -2,7 +2,7 @@
 First, a warning. **Incorrectly setting up this project may permanently damage your controller. Proceed at your own risk.**
 
 You will need:
-* An Arduino (See Board Compatibility)
+* An Arduino (See [Board Compatibility](https://github.com/VinnyF/GameCube-Controller-Reader/wiki/Board-Compatibility))
 * A Bi-Directional Logic Converter ([I recommend this one](https://www.sparkfun.com/products/12009))
 * A GameCube Controller
 * A GameCube Controller extension cable (Technically optionally but very highly recommended)
