@@ -4,7 +4,7 @@ The GCReader test software is packaged with the GC library. The source code is l
 
 It was written in Visual Studio and is meant to run on 32 or 64-bit Windows. It works on my 64-bit Windows 10 machine, but I haven't tried it on anything else.
 
-This was my first time writing any sort of program with a GUI, so a lot of the code was copied from the MSDN documentation. Also, I found the code for using communicating with the serial ports [here](https://playground.arduino.cc/Interfacing/CPPWindows).
+This was my first time writing any sort of program with a GUI, so a lot of the code was copied from the MSDN documentation. Also, I found the code for communicating with the serial ports [here](https://playground.arduino.cc/Interfacing/CPPWindows).
 
 Before running the software, upload the code for the Arduino located at `/examples/GCReader_INO/GC_Reader.ino`. This is required for the software to work.
 
